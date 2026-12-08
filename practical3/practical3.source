@@ -1,0 +1,18 @@
+Directory-Oriented Linux Commands
+1. Print current working directory:
+   pwd
+
+2. Create single and nested directories using -p and verbose -v options:
+   mkdir -v projects
+   mkdir -pv projects/c_prog/src projects/c_prog/bin
+
+3. Navigate across directory hierarchy:
+   cd projects/c_prog/src
+   pwd
+   cd ../..
+   pwd
+   cd -
+
+4. Remove empty directories using rmdir and -p option:
+   rmdir -v projects/c_prog/bin
+   rmdir -pv projects/c_prog/src

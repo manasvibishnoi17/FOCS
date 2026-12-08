@@ -1,0 +1,25 @@
+Basic System and User Status Commands
+1. User identity and session commands:
+   whoami
+   id
+   who
+   tty
+
+2. System information, memory, and uptime:
+   uname -a
+   hostname
+   uptime -p
+   free -h
+
+3. Date, calendar, documentation, and history:
+   date
+   cal
+   man ls
+   help cd
+   history | tail -n 10
+
+4. Privilege escalation and terminal control (run with caution):
+   sudo apt update
+   su - $USER
+   clear
+   # sudo reboot

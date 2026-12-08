@@ -1,0 +1,34 @@
+Linux Memory Monitoring Commands and Dynamic Memory Allocation (malloc & sbrk)
+1. Monitor system memory usage from CLI:
+   free -m
+   vmstat 1 5
+
+2. Create mem_alloc.c using malloc() and sbrk():
+   cat << 'EOF' > mem_alloc.c
+   #include <stdio.h>
+   #include <stdlib.h>
+   #include <unistd.h>
+
+   int main() {
+       void *initial_brk = sbrk(0);
+       printf("Initial program break: %p\n", initial_brk);
+
+       int *arr = (int *)malloc(1024 * sizeof(int));
+       if (arr == NULL) {
+           perror("malloc failed");
+           return 1;
+       }
+       for (int i = 0; i < 1024; i++) arr[i] = i * 2;
+
+       void *new_brk = sbrk(0);
+       printf("Program break after malloc: %p\n", new_brk);
+       printf("Sample value arr[10] = %d\n", arr[10]);
+
+       free(arr);
+       return 0;
+   }
+   EOF
+
+3. Compile and execute:
+   gcc mem_alloc.c -o mem_alloc
+   ./mem_alloc

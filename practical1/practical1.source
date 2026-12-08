@@ -1,0 +1,42 @@
+Steps for GCC Compilation, Timestamping, and Makefile Automation
+1. Check GCC installation and create a working directory:
+   gcc --version
+   mkdir lab1_gcc && cd lab1_gcc
+
+2. Create a sample C program (hello.c):
+   cat << 'EOF' > hello.c
+   #include <stdio.h>
+   int main() {
+       printf("Hello, Ubuntu Linux & GCC!\n");
+       return 0;
+   }
+   EOF
+
+3. Compile and execute the program manually:
+   gcc hello.c -o hello
+   ./hello
+
+4. Check file timestamps before and after recompilation:
+   stat hello.c hello
+   touch hello.c
+   ls -l --time-style=full-iso hello.c hello
+
+5. Create a Makefile to automate compilation and cleanup:
+   cat << 'EOF' > Makefile
+   CC = gcc
+   CFLAGS = -Wall -g
+   TARGET = hello
+
+   all: $(TARGET)
+
+   $(TARGET): hello.c
+   	$(CC) $(CFLAGS) hello.c -o $(TARGET)
+
+   clean:
+   	rm -f $(TARGET)
+   EOF
+
+6. Run make and clean targets:
+   make
+   ./hello
+   make clean

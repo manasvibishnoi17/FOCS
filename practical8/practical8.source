@@ -1,0 +1,19 @@
+Linux CLI Operations for File Management, Navigation, Viewing, and Help
+1. Navigate and organize workspace:
+   cd ~
+   mkdir -p cli_practice/docs cli_practice/logs
+   cd cli_practice
+
+2. Create and manage text files:
+   printf "Entry 1: System boot\nEntry 2: Network up\nEntry 3: User login\n" > logs/system.log
+   cp logs/system.log docs/system_backup.log
+   ls -lh docs/ logs/
+
+3. View file contents using head, tail, and cat:
+   cat -n logs/system.log
+   head -n 2 logs/system.log
+   tail -n 1 logs/system.log
+
+4. Obtain built-in terminal help:
+   cp --help
+   man tail

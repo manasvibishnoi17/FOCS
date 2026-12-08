@@ -1,0 +1,21 @@
+Basic Linux OS Commands for Navigation, File Manipulation, and Viewing
+1. Directory navigation and listing:
+   mkdir -p ~/fcs_lab2/dir1 ~/fcs_lab2/dir2
+   cd ~/fcs_lab2
+   ls -la
+
+2. Create and view files:
+   echo "Fundamentals of Computer Science" > sample.txt
+   echo "Line 2: Linux CLI Basics" >> sample.txt
+   cat sample.txt
+   less sample.txt
+
+3. Copy, move/rename, and remove files:
+   cp sample.txt dir1/sample_copy.txt
+   mv dir1/sample_copy.txt dir2/renamed_sample.txt
+   ls -R
+   rm -i dir2/renamed_sample.txt
+
+4. Locate binaries and inspect command summaries:
+   whereis ls gcc bash
+   whatis ls cp mv rm cat less

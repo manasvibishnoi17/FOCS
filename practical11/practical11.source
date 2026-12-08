@@ -1,0 +1,20 @@
+Steps to create a VM on Google Compute Engine
+1. Sign in to console.cloud.google.com and create / select a project.
+2. Open Compute Engine -> VM instances and enable the Compute Engine API.
+3. Click Create instance and enter the name fcs-vm.
+4. Select a region and zone, and the machine type e2-micro (low cost).
+5. Under Boot disk choose Ubuntu 22.04 LTS and a 10 GB standard disk.
+6. Tick Allow HTTP traffic in the firewall section and click Create.
+7. When the status shows a green tick, click SSH to open a terminal in the browser.
+
+The same VM can be created from the command line with the gcloud tool:
+gcloud compute instances create fcs-vm --zone=asia-south1-a \
+  --machine-type=e2-micro --image-family=ubuntu-2204-lts \
+  --image-project=ubuntu-os-cloud
+
+Basic Linux operations on the VM
+mkdir cloud_demo ; cd cloud_demo
+echo "Hello from my cloud VM" > hello.txt
+cat hello.txt ; ls -l
+whoami ; pwd ; uname -a
+df -h / ; free -h ; uptime

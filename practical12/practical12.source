@@ -1,0 +1,15 @@
+Steps to Create and Use a Virtual Machine in VirtualBox (Type-2 Hypervisor)
+1. Install Oracle VM VirtualBox and download the Ubuntu 22.04 LTS ISO image.
+2. Open VirtualBox and click 'New' to create a Virtual Machine:
+   - Name: Ubuntu-FCS-VM
+   - Type: Linux | Version: Ubuntu (64-bit)
+3. Allocate Hardware Resources:
+   - Base Memory (RAM): 2048 MB (2 GB)
+   - Processors: 2 vCPUs
+   - Virtual Hard Disk: 20 GB VDI (Dynamically allocated)
+4. Mount the Ubuntu 22.04 ISO under Settings -> Storage -> Controller: IDE.
+5. Start the VM, complete the Ubuntu OS installation, and reboot.
+6. Verify virtualization inside the guest VM terminal:
+   lscpu | grep -i virtualization
+   hostnamectl
+   ip addr show

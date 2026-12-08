@@ -1,0 +1,3 @@
+Experiment No. 2
+
+Aim: Execute basic commands of Linux OS: Navigation (ls, cd), File manipulation (cp, mv, rm), Viewing (cat, less), and command lookup (whereis, whatis) with their options.

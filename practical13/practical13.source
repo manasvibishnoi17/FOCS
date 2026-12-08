@@ -1,0 +1,17 @@
+Linux System Performance Monitoring Commands
+1. Real-time process and CPU monitoring:
+   top -n 1 -b | head -n 20
+   htop
+
+2. Memory utilization summary (in human-readable format):
+   free -h
+
+3. Virtual memory, processes, swap, and CPU statistics:
+   vmstat 2 5
+
+4. CPU and Disk I/O device statistics (requires sysstat package):
+   iostat -xz 1 3
+
+5. Inspect top memory and CPU consuming processes:
+   ps aux --sort=-%mem | head -n 6
+   ps aux --sort=-%cpu | head -n 6

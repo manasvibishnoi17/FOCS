@@ -1,0 +1,20 @@
+Cloud Computing Service Models (IaaS, PaaS, SaaS) & Deployment Models Activity
+1. Infrastructure as a Service (IaaS):
+   - Provider manages: Virtualization, Servers, Storage, Networking.
+   - User manages: OS, Middleware, Runtime, Data, Applications.
+   - Hands-on example: Provisioning an AWS EC2 / Google Compute Engine VM instance.
+
+2. Platform as a Service (PaaS):
+   - Provider manages: Underlying infrastructure + OS + Runtime environment.
+   - User manages: Application code and data.
+   - Hands-on example: Deploying a web app on Google App Engine, Heroku, or Render.
+
+3. Software as a Service (SaaS):
+   - Provider manages: Complete software stack hosted on the cloud.
+   - User accesses via browser/client.
+   - Hands-on example: Using Google Workspace (Docs/Drive), GitHub Codespaces, or Office 365.
+
+4. Cloud Deployment Models Comparison:
+   - Public Cloud: Shared multi-tenant infrastructure (AWS, GCP, Azure).
+   - Private Cloud: Dedicated single-organization infrastructure (OpenStack, VMware).
+   - Hybrid Cloud: Combination of on-premises private cloud and public cloud resources.

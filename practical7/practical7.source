@@ -1,0 +1,21 @@
+Fundamental Local Git Operations
+1. Configure Git user identity:
+   git config --global user.name "Student Name"
+   git config --global user.email "student@example.com"
+
+2. Initialize a new local Git repository:
+   mkdir git_demo && cd git_demo
+   git init
+
+3. Create files, check status, stage, and commit:
+   echo "# FCS Git Lab" > README.md
+   git status
+   git add README.md
+   git commit -m "Initial commit: add README"
+
+4. Modify file and inspect commit history:
+   echo "Practicing version control." >> README.md
+   git diff
+   git add README.md
+   git commit -m "Update README with lab details"
+   git log --oneline --graph --decorate

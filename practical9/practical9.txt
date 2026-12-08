@@ -1,0 +1,3 @@
+Experiment No. 9
+
+Aim: To create and manage a GitHub repository and synchronize local and remote repositories using basic Git commands.
